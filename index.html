@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Sayang</title>
+    
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<audio id="music" loop>
+    <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<button class="music-btn hidden" id="musicBtn" onclick="toggleMusic()">
+    🔊
+</button>
+
+<div class="hearts"></div>
+
+<!-- OPENING -->
+<div class="opening" id="opening">
+    <h1>Hai Sayang 🤍</h1>
+    <p>Aku punya sesuatu buat kamu</p>
+    <button onclick="openPage()">Klik di sini</button>
+</div>
+
+<!-- CONTENT -->
+<div class="content hidden" id="content">
+
+    <div class="card">
+        <h2>Selamat Ulang Tahun Pacarku</h2>
+        <h1 class="name">Raeeeey</h1>
+
+        <p class="message">
+            Semoga di umur baru ini sayang sehat, selalu, bahagia  
+            dan semua mimpi sayang satu per satu tercapai,  
+            Saa bersyukur banget punya raey🤍🎂💐😘
+        </p>
+
+        <div class="countdown" id="countdown"></div>
+    </div>
+
+    <div class="card">
+        <h3>My boyfriend's photo that I took by myself :3</h3>
+        <div class="gallery">
+            <img src="img/foto2.jpeg" alt="Foto 2">
+            <img src="img/foto1.jpeg" alt="Foto 1">
+            <img src="img/foto3.jpeg" alt="Foto 3">
+        </div>
+    </div>
+
+    <div class="card">
+        <h3>Surat dari Syahirah</h3>
+        <p>
+            Terima kasih sudah bertahan sejauh ini sama saa  
+            terima kasih buat semua tawa dan cerita  
+            saa harap kita selalu saling jaga dan makin sayang.
+            sayang banget ulang tahun kali ini ga bisa kita rayain bareng padahal saa udah punya
+            banyak planning tapi gapapa kita rayain pas jumpa besok yah.
+        </p>
+        <p class="signature">looovveee uuuu babyyy 💗🤍</p>
+    </div>
+
+    <div class="bottom-btn">
+        <button onclick="openModal()">Klik aku 💗</button>
+    </div> 
+    
+</div>
+
+<!-- MODAL -->
+<div class="modal hidden" id="loveModal">
+    <div class="modal-box">
+        <h2>ray sayang saa ga?</h2>
+        <div class="modal-btn">
+            <button class="yes" onclick="answerYes()">Yes 💗</button>
+            <button class="no" onclick="answerNo()">No 😭</button>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script src="script.js"></script>
+
+</body>
+</html>
